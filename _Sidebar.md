@@ -1,1 +1,1 @@
-[[https://github.com/Dencit/SimpleMVC|internal-ref]]
+[[smvc|https://github.com/Dencit/SimpleMVC]]
